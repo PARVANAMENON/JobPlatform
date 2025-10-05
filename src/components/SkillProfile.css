@@ -1,0 +1,169 @@
+.skill-profile-container {
+  padding: 40px 0;
+  min-height: calc(100vh - 80px);
+  background: #f8f9fa;
+}
+
+.skill-profile-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.skill-profile-header h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.skill-profile-header p {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.skill-profile-form-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.skill-profile-form {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.certifications-input-container,
+.tools-input-container {
+  margin-top: 10px;
+}
+
+.certifications-input,
+.tools-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.certifications-input .form-input,
+.tools-input .form-input {
+  flex: 1;
+}
+
+.certifications-list,
+.tools-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.certification-tag,
+.tool-tag {
+  background: #e8f5e8;
+  color: #2e7d32;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.certification-remove,
+.tool-remove {
+  background: none;
+  border: none;
+  color: #2e7d32;
+  cursor: pointer;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 0;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.3s ease;
+}
+
+.certification-remove:hover,
+.tool-remove:hover {
+  background-color: #2e7d32;
+  color: white;
+}
+
+.form-actions {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-end;
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 2px solid #f1f3f4;
+}
+
+.success-message {
+  text-align: center;
+  padding: 80px 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.success-message i {
+  font-size: 4rem;
+  color: #28a745;
+  margin-bottom: 20px;
+}
+
+.success-message h2 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.success-message p {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+  .skill-profile-container {
+    padding: 20px 0;
+  }
+  
+  .skill-profile-header h1 {
+    font-size: 2rem;
+  }
+  
+  .skill-profile-form {
+    padding: 30px 20px;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .certifications-input,
+  .tools-input {
+    flex-direction: column;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+  
+  .form-actions .btn {
+    width: 100%;
+  }
+}
